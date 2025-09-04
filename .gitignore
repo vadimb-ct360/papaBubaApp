@@ -1,0 +1,21 @@
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Builds
+build/
+DerivedData/
+*.ipa
+
+# CocoaPods 
+Pods/
+
+
+# macOS cruft
+.DS_Store
+
+# Certificates / secrets
+*.p12
+*.mobileprovision
+

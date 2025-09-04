@@ -1,0 +1,645 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F4C3BCCDABAE25E1DBB0F4C /* Pods_papaBubaApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18F8EE3BDBD2DBC560EE3AF8 /* Pods_papaBubaApp.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D8F7519E2E68F05400E5CF99 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8F7517F2E68F05200E5CF99 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8F751862E68F05200E5CF99;
+			remoteInfo = papaBubaApp;
+		};
+		D8F751A82E68F05400E5CF99 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8F7517F2E68F05200E5CF99 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8F751862E68F05200E5CF99;
+			remoteInfo = papaBubaApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		18F8EE3BDBD2DBC560EE3AF8 /* Pods_papaBubaApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_papaBubaApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		25D922B092F70FE50D58EF05 /* Pods-papaBubaApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-papaBubaApp.debug.xcconfig"; path = "Target Support Files/Pods-papaBubaApp/Pods-papaBubaApp.debug.xcconfig"; sourceTree = "<group>"; };
+		D8F751872E68F05200E5CF99 /* papaBubaApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = papaBubaApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8F7519D2E68F05400E5CF99 /* papaBubaAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = papaBubaAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8F751A72E68F05400E5CF99 /* papaBubaAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = papaBubaAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF7D68DDE29A362BBCA4B8A2 /* Pods-papaBubaApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-papaBubaApp.release.xcconfig"; path = "Target Support Files/Pods-papaBubaApp/Pods-papaBubaApp.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D8F751AF2E68F05400E5CF99 /* Exceptions for "papaBubaApp" folder in "papaBubaApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D8F751862E68F05200E5CF99 /* papaBubaApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D8F751892E68F05200E5CF99 /* papaBubaApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D8F751AF2E68F05400E5CF99 /* Exceptions for "papaBubaApp" folder in "papaBubaApp" target */,
+			);
+			path = papaBubaApp;
+			sourceTree = "<group>";
+		};
+		D8F751A02E68F05400E5CF99 /* papaBubaAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = papaBubaAppTests;
+			sourceTree = "<group>";
+		};
+		D8F751AA2E68F05400E5CF99 /* papaBubaAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = papaBubaAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D8F751842E68F05200E5CF99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F4C3BCCDABAE25E1DBB0F4C /* Pods_papaBubaApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F7519A2E68F05400E5CF99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F751A42E68F05400E5CF99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4EF767B7DD4C9A70F0E7651F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				25D922B092F70FE50D58EF05 /* Pods-papaBubaApp.debug.xcconfig */,
+				FF7D68DDE29A362BBCA4B8A2 /* Pods-papaBubaApp.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		D8F7517E2E68F05200E5CF99 = {
+			isa = PBXGroup;
+			children = (
+				D8F751892E68F05200E5CF99 /* papaBubaApp */,
+				D8F751A02E68F05400E5CF99 /* papaBubaAppTests */,
+				D8F751AA2E68F05400E5CF99 /* papaBubaAppUITests */,
+				D8F751882E68F05200E5CF99 /* Products */,
+				4EF767B7DD4C9A70F0E7651F /* Pods */,
+				E5ACF31E81A805E8DA8E401D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D8F751882E68F05200E5CF99 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D8F751872E68F05200E5CF99 /* papaBubaApp.app */,
+				D8F7519D2E68F05400E5CF99 /* papaBubaAppTests.xctest */,
+				D8F751A72E68F05400E5CF99 /* papaBubaAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E5ACF31E81A805E8DA8E401D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				18F8EE3BDBD2DBC560EE3AF8 /* Pods_papaBubaApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D8F751862E68F05200E5CF99 /* papaBubaApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8F751B02E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaApp" */;
+			buildPhases = (
+				38286B6E60D038466E41CC83 /* [CP] Check Pods Manifest.lock */,
+				D8F751832E68F05200E5CF99 /* Sources */,
+				D8F751842E68F05200E5CF99 /* Frameworks */,
+				D8F751852E68F05200E5CF99 /* Resources */,
+				1709BD22D122C73671C73DE3 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D8F751892E68F05200E5CF99 /* papaBubaApp */,
+			);
+			name = papaBubaApp;
+			productName = papaBubaApp;
+			productReference = D8F751872E68F05200E5CF99 /* papaBubaApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D8F7519C2E68F05400E5CF99 /* papaBubaAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8F751B52E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaAppTests" */;
+			buildPhases = (
+				D8F751992E68F05400E5CF99 /* Sources */,
+				D8F7519A2E68F05400E5CF99 /* Frameworks */,
+				D8F7519B2E68F05400E5CF99 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D8F7519F2E68F05400E5CF99 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D8F751A02E68F05400E5CF99 /* papaBubaAppTests */,
+			);
+			name = papaBubaAppTests;
+			productName = papaBubaAppTests;
+			productReference = D8F7519D2E68F05400E5CF99 /* papaBubaAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D8F751A62E68F05400E5CF99 /* papaBubaAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8F751B82E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaAppUITests" */;
+			buildPhases = (
+				D8F751A32E68F05400E5CF99 /* Sources */,
+				D8F751A42E68F05400E5CF99 /* Frameworks */,
+				D8F751A52E68F05400E5CF99 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D8F751A92E68F05400E5CF99 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D8F751AA2E68F05400E5CF99 /* papaBubaAppUITests */,
+			);
+			name = papaBubaAppUITests;
+			productName = papaBubaAppUITests;
+			productReference = D8F751A72E68F05400E5CF99 /* papaBubaAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8F7517F2E68F05200E5CF99 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					D8F751862E68F05200E5CF99 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					D8F7519C2E68F05400E5CF99 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D8F751862E68F05200E5CF99;
+					};
+					D8F751A62E68F05400E5CF99 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D8F751862E68F05200E5CF99;
+					};
+				};
+			};
+			buildConfigurationList = D8F751822E68F05200E5CF99 /* Build configuration list for PBXProject "papaBubaApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D8F7517E2E68F05200E5CF99;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D8F751882E68F05200E5CF99 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D8F751862E68F05200E5CF99 /* papaBubaApp */,
+				D8F7519C2E68F05400E5CF99 /* papaBubaAppTests */,
+				D8F751A62E68F05400E5CF99 /* papaBubaAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D8F751852E68F05200E5CF99 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F7519B2E68F05400E5CF99 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F751A52E68F05400E5CF99 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1709BD22D122C73671C73DE3 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-papaBubaApp/Pods-papaBubaApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-papaBubaApp/Pods-papaBubaApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-papaBubaApp/Pods-papaBubaApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		38286B6E60D038466E41CC83 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-papaBubaApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8F751832E68F05200E5CF99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F751992E68F05400E5CF99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F751A32E68F05400E5CF99 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D8F7519F2E68F05400E5CF99 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8F751862E68F05200E5CF99 /* papaBubaApp */;
+			targetProxy = D8F7519E2E68F05400E5CF99 /* PBXContainerItemProxy */;
+		};
+		D8F751A92E68F05400E5CF99 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8F751862E68F05200E5CF99 /* papaBubaApp */;
+			targetProxy = D8F751A82E68F05400E5CF99 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D8F751B12E68F05400E5CF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 25D922B092F70FE50D58EF05 /* Pods-papaBubaApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = papaBubaApp/papaBubaApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = papaBubaApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8F751B22E68F05400E5CF99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF7D68DDE29A362BBCA4B8A2 /* Pods-papaBubaApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = papaBubaApp/papaBubaApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = papaBubaApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8F751B32E68F05400E5CF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D8F751B42E68F05400E5CF99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8F751B62E68F05400E5CF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/papaBubaApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/papaBubaApp";
+			};
+			name = Debug;
+		};
+		D8F751B72E68F05400E5CF99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/papaBubaApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/papaBubaApp";
+			};
+			name = Release;
+		};
+		D8F751B92E68F05400E5CF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = papaBubaApp;
+			};
+			name = Debug;
+		};
+		D8F751BA2E68F05400E5CF99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9LW4L5EAU7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.intersofteurasia.papaBubaAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = papaBubaApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D8F751822E68F05200E5CF99 /* Build configuration list for PBXProject "papaBubaApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8F751B32E68F05400E5CF99 /* Debug */,
+				D8F751B42E68F05400E5CF99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8F751B02E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8F751B12E68F05400E5CF99 /* Debug */,
+				D8F751B22E68F05400E5CF99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8F751B52E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8F751B62E68F05400E5CF99 /* Debug */,
+				D8F751B72E68F05400E5CF99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8F751B82E68F05400E5CF99 /* Build configuration list for PBXNativeTarget "papaBubaAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8F751B92E68F05400E5CF99 /* Debug */,
+				D8F751BA2E68F05400E5CF99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D8F7517F2E68F05200E5CF99 /* Project object */;
+}
